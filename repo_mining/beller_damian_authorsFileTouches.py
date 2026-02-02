@@ -51,13 +51,14 @@ def countfiles(dictfiles, lsttokens, repo):
                 filesjson = shaDetails['files']
 
                 for filenameObj in filesjson:
-                    filename = filenameObj['filename']
-                    if filename not in dictfiles:
-                        dictfiles[filename] = []
-                    
-                    dictfiles[filename].append({"author": author, "date": date, "sha": sha})
+                    if "" in filename:
+                        filename = filenameObj['filename']
+                        if filename not in dictfiles:
+                            dictfiles[filename] = []
+                        
+                        dictfiles[filename].append({"author": author, "date": date, "sha": sha})
 
-                    print(filename, author, date)
+                        print(filename, author, date)
             ipage += 1
     except:
         print("Error receiving data")
