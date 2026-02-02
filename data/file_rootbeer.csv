@@ -1,0 +1,934 @@
+Filename,Author,Date,SHA
+app/build.gradle.kts,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+app/build.gradle.kts,Scott Alexander-Bown,2024-09-18T10:02:36Z,8e8bc3c6a4494da20259b86f4e3c45ca8131241a
+app/build.gradle.kts,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/build.gradle.kts,Artsem Kurantsou,2024-08-17T14:34:47Z,e14e07404b8179f3b21622487665daa8bf4d5c64
+app/build.gradle.kts,Artsem Kurantsou,2024-08-05T18:31:03Z,3e41e6aefabf3ab3454fee2daf3495eef28d4bc9
+app/build.gradle.kts,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+app/proguard-rules.pro,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+app/proguard-rules.pro,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/proguard-rules.pro,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+app/proguard-rules.pro,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+build.gradle.kts,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+build.gradle.kts,Artsem Kurantsou,2024-08-17T14:34:47Z,e14e07404b8179f3b21622487665daa8bf4d5c64
+build.gradle.kts,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+gradle.properties,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+gradle.properties,Scott Alexander-Bown,2024-09-18T10:02:36Z,8e8bc3c6a4494da20259b86f4e3c45ca8131241a
+gradle.properties,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+gradle.properties,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+gradle.properties,Scott Alexander-Bown,2021-05-04T06:47:42Z,2989cba895e9b120bf4e58e5acc6de094e9af7f5
+gradle.properties,Matthew Rollings,2020-02-08T20:34:17Z,ed68820859608ab80d474bf8bb204701abd201f7
+gradle.properties,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+gradle.properties,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+gradle.properties,Scott Alexander-Bown,2018-06-14T16:02:26Z,5df12191873048f73f850001ac8ed468add11958
+gradle.properties,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+gradle.properties,Frieder Bluemle,2017-05-11T16:31:26Z,cc031400609f12f9026ff2fed18122696f4d6436
+gradle.properties,Scott Alexander-Bown,2017-03-29T11:25:16Z,938802ea0bccba79a241794bba034d0e19223b40
+gradle.properties,Scott Alexander-Bown,2016-05-18T08:05:58Z,348738affda3a94a65fa0fdb61c893b712e9f730
+gradle.properties,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+gradle.properties,Scott Alexander-Bown,2015-09-16T12:13:36Z,3cb4504b4013738a03485e1f8541c0b17eab102c
+gradle.properties,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+gradle.properties,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+gradle/libs.versions.toml,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+gradle/libs.versions.toml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+gradle/libs.versions.toml,Artsem Kurantsou,2024-08-04T21:38:30Z,d932b8083c29f96535e7fb62eff94bea27cbdbf7
+gradle/libs.versions.toml,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+gradle/wrapper/gradle-wrapper.properties,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+gradle/wrapper/gradle-wrapper.properties,Artsem Kurantsou,2024-08-04T21:38:30Z,d932b8083c29f96535e7fb62eff94bea27cbdbf7
+gradle/wrapper/gradle-wrapper.properties,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+gradle/wrapper/gradle-wrapper.properties,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+gradle/wrapper/gradle-wrapper.properties,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+gradle/wrapper/gradle-wrapper.properties,mat,2020-01-28T12:31:03Z,86a8555a530bb93055031b2a45fc68c867a94c45
+gradle/wrapper/gradle-wrapper.properties,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+gradle/wrapper/gradle-wrapper.properties,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+gradle/wrapper/gradle-wrapper.properties,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+gradle/wrapper/gradle-wrapper.properties,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+gradle/wrapper/gradle-wrapper.properties,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+gradle/wrapper/gradle-wrapper.properties,Frieder Bluemle,2017-05-11T16:31:26Z,cc031400609f12f9026ff2fed18122696f4d6436
+gradle/wrapper/gradle-wrapper.properties,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+gradle/wrapper/gradle-wrapper.properties,Scott Alexander-Bown,2017-03-24T14:15:39Z,4318323bf59f6cf10f0dca7c5d6ab287365224a2
+gradle/wrapper/gradle-wrapper.properties,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+gradle/wrapper/gradle-wrapper.properties,Scott Alexander-Bown,2016-05-17T15:21:28Z,adb1e4095f76bff47ae3473d8984780ed07970a7
+gradle/wrapper/gradle-wrapper.properties,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+rootbeerlib/build.gradle.kts,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+rootbeerlib/build.gradle.kts,Scott Alexander-Bown,2024-09-18T10:02:36Z,8e8bc3c6a4494da20259b86f4e3c45ca8131241a
+rootbeerlib/build.gradle.kts,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+rootbeerlib/build.gradle.kts,Artsem Kurantsou,2024-08-05T19:48:03Z,11ba09700227aab073b39ecb96b8b1aedbd2f39f
+rootbeerlib/build.gradle.kts,Artsem Kurantsou,2024-08-05T19:38:36Z,34a6b47d6e3ea308e84122ab586ca9db007040e5
+rootbeerlib/build.gradle.kts,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+rootbeerlib/proguard-rules.pro,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+rootbeerlib/proguard-rules.pro,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/proguard-rules.pro,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/proguard-rules.pro,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+settings.gradle.kts,Niall Scott,2024-10-04T07:42:57Z,eff976a9eec1706957b2fa594672105fa9c3fa1e
+settings.gradle.kts,Scott Alexander-Bown,2024-09-18T10:02:36Z,8e8bc3c6a4494da20259b86f4e3c45ca8131241a
+settings.gradle.kts,Artsem Kurantsou,2024-08-05T18:31:03Z,3e41e6aefabf3ab3454fee2daf3495eef28d4bc9
+settings.gradle.kts,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+rootbeerlib/gradle.properties,Scott Alexander-Bown,2024-09-18T10:02:36Z,8e8bc3c6a4494da20259b86f4e3c45ca8131241a
+rootbeerlib/gradle.properties,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/gradle.properties,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/gradle.properties,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+README.md,Scott Alexander-Bown,2024-09-12T10:18:34Z,269dac81db7953d20c07c3ed5bc749f9909cf880
+README.md,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+README.md,Scott Alexander-Bown,2021-06-07T08:54:51Z,363a9e7182c4fcf367bc67b2dcdebf2fa2aaf565
+README.md,Harsh Mahajan,2021-06-07T08:50:08Z,e4345bad5d14b575ae4ecd1cb967f38983fcf73e
+README.md,Scott Alexander-Bown,2021-05-04T07:04:38Z,95821ecec2e77d7e7c0bb0676ec9548c67c7ad1b
+README.md,Prempal Singh,2020-07-27T18:50:09Z,5fef9f62f96cdd67b38871bbe4b40557ca007620
+README.md,Matthew Rollings,2020-07-21T13:58:39Z,03b7ecb5e7380d3d7fbf8aeefa94298f6102bc9b
+README.md,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+README.md,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+README.md,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+README.md,Matthew Rollings,2020-01-30T13:05:20Z,53b32c3371fb5cdcf2f1dba3620cfc4fa95b0ffc
+README.md,mat,2020-01-28T13:12:19Z,e7b4490d79d5f1a85aa53ee694a7c89c95ebfa46
+README.md,mat,2020-01-28T13:03:18Z,b8986907f154b243184862a3766a4c6c7b3a4271
+README.md,mat,2020-01-28T12:51:22Z,2aed9bd67f4e3d842c4ba45114b46a884d0e0271
+README.md,zhqcqupt,2019-11-29T17:15:51Z,5ad3a24ada2168a30469077449e7a2ec6cc6a520
+README.md,Matthew Rollings,2019-06-10T10:29:09Z,34881479496dc7df5dae3063dc6279b310e1273e
+README.md,Jamie Cruwys,2019-05-02T15:28:11Z,39def0663f35511a9174c726931d627735e4ab0b
+README.md,Matthew Rollings,2018-11-04T09:36:21Z,f1c97faaf5cfd000aa70846fb3df201b6ee74b66
+README.md,Shanmugasanthosh,2018-11-04T05:03:57Z,7c971367fdab3e811c2cb2e02f0cd462c398dc21
+README.md,Matthew Rollings,2018-06-25T08:00:15Z,593ff5670c7286faf69ca188b977c7d3d1a478c1
+README.md,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+README.md,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+README.md,Scott Alexander-Bown,2017-03-29T11:25:16Z,938802ea0bccba79a241794bba034d0e19223b40
+README.md,Matthew Rollings,2017-03-29T11:18:37Z,1d91999332432d5bb85facfb184fa5b525a8667c
+README.md,Matthew Rollings,2017-03-24T16:11:58Z,91e0a1137bb78c1e33e209ca0cd3f8946f8682fe
+README.md,Scott Alexander-Bown,2016-07-01T20:21:13Z,f2468414010fd166847f732b8c7a9c6056d2cb2b
+README.md,Scott Alexander-Bown,2016-05-18T08:05:58Z,348738affda3a94a65fa0fdb61c893b712e9f730
+README.md,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+README.md,Scott Alexander-Bown,2016-01-06T09:32:33Z,03f20a1d02197c20ce2bb4546c1217907f96c78e
+README.md,Litrik De Roy,2016-01-06T09:29:30Z,2ad5f5c7a59c607ac76c2e18a96e8ecd87d3fb5f
+README.md,Scott Alexander-Bown,2015-09-17T12:49:01Z,5fded9a291f581ad0454410e6c0e2fe7e5f136f8
+README.md,Scott Alexander-Bown,2015-09-17T12:48:32Z,7c478439177eea950dd1c269b253e3f12084ab1a
+README.md,Scott Alexander-Bown,2015-07-01T08:28:32Z,340ec513d4e308496f6ad5ee463e7dfd8a0678d4
+README.md,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+README.md,Scott Alexander-Bown,2015-06-30T15:31:31Z,d25330ca21a2dab82f0433060e3fc79ff5a68c84
+README.md,Matthew Rollings,2015-06-30T15:07:09Z,edbb6c26ec9dcbc253e067a92066fd7f41fdabf2
+README.md,Matthew Rollings,2015-06-30T15:06:34Z,8ea9eb2e5ee6a9319afb97769bfd5b97c57d6414
+README.md,Matthew Rollings,2015-06-30T15:04:49Z,c0c5f9a28b857d94178b2c38cd0650ccbf1fd3b6
+README.md,Scott Alexander-Bown,2015-06-30T14:59:24Z,18bbac8b71f7cb483cfcb7330609c8dbf07d911a
+README.md,Scott Alexander-Bown,2015-06-30T14:45:12Z,9bb704339eddab021e2c54e1df2aea72a8950ebb
+README.md,Scott Alexander-Bown,2015-06-30T14:14:08Z,4926749156fbd8e1d48ec713aaf1269e84e8b6b5
+README.md,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+README.md,Scott Alexander-Bown,2015-06-26T18:49:17Z,9c870568496789c254efd1f6394e00fa72f89763
+README.md,Scott Alexander-Bown,2015-06-19T09:05:57Z,434ba09c7af9ca1982869ca8025d8bd98a75e0e8
+README.md,Scott Alexander-Bown,2015-06-19T09:01:56Z,18f04e8a7c0888f0f3dfa90f25ab52ceb13c4278
+.circleci/config.yml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+.circleci/config.yml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+.circleci/config.yml,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+.circleci/config.yml,mat,2020-02-04T13:21:36Z,2da6dd11e1175cdefee44d17d4495f5877b55b50
+.circleci/config.yml,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+.circleci/config.yml,Matthew Rollings,2018-05-11T16:10:49Z,96eadfe43f0ec6a09ae8c8e3d405b0a2c577b888
+.circleci/config.yml,Matthew Rollings,2018-05-11T13:31:48Z,d9419850163253e0112e9ad955471e2e7bb7b025
+.circleci/config.yml,Matthew Rollings,2018-05-11T13:27:52Z,5655f015ac5a90f684b5a296b9e4298ffc2d2224
+.github/ISSUE_TEMPLATE.md,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+.github/PULL_REQUEST_TEMPLATE.md,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+CHANGE_LOG.md,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/AndroidManifest.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/AndroidManifest.xml,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+app/src/main/AndroidManifest.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/AndroidManifest.xml,Deepak PK,2020-03-11T09:28:40Z,e221a52b1e2ec3b0bb5c7d1fa660daa38fc16cf9
+app/src/main/AndroidManifest.xml,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/main/AndroidManifest.xml,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/src/main/AndroidManifest.xml,Scott Alexander-Bown,2016-07-01T20:14:26Z,0303b365a975e25e30feb22db0d38c203dc1dd9f
+app/src/main/AndroidManifest.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/AndroidManifest.xml,Scott Alexander-Bown,2015-10-01T15:20:16Z,c637d4867f93a39c88195907ebe8c980729b9281
+app/src/main/AndroidManifest.xml,Alessandro Yuichi Okimoto,2015-10-01T12:26:13Z,698aca1d3ac172481a6c743a2bd3ccf6ba248f78
+app/src/main/AndroidManifest.xml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/src/main/AndroidManifest.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/java/com/scottyab/rootbeer/sample/CheckForRootWorker.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/CheckForRootWorker.kt,grubeli,2021-11-16T14:04:57Z,091a157959a2de58abc4b51b99fb9189ecd284e2
+app/src/main/java/com/scottyab/rootbeer/sample/CheckForRootWorker.kt,Scott Alexander-Bown,2021-05-24T07:46:20Z,d9057ce490c3481bc9be852e343678c93860e6a8
+app/src/main/java/com/scottyab/rootbeer/sample/CheckForRootWorker.kt,Scott Alexander-Bown,2021-05-24T07:45:07Z,c0840f172dfe0ec292f49b0a49baeba2dc26b8ed
+app/src/main/java/com/scottyab/rootbeer/sample/CheckForRootWorker.kt,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+app/src/main/java/com/scottyab/rootbeer/sample/CheckForRootWorker.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.kt,Artsem Kurantsou,2024-08-05T18:31:03Z,3e41e6aefabf3ab3454fee2daf3495eef28d4bc9
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.kt,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/RootItemResult.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/RootItemResult.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/RootSampleApp.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/RootSampleApp.kt,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+app/src/main/java/com/scottyab/rootbeer/sample/RootSampleApp.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/extensions/ViewExtensions.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/extensions/ViewExtensions.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/ui/ResultIconView.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/ui/ResultIconView.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/ui/RootItemAdapter.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/ui/RootItemAdapter.kt,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+app/src/main/java/com/scottyab/rootbeer/sample/ui/RootItemAdapter.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/ui/RootedResultTextView.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/ui/RootedResultTextView.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/ui/ScopedActivity.kt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/java/com/scottyab/rootbeer/sample/ui/ScopedActivity.kt,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable/ic_check_circle_green_24dp.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/drawable/ic_check_circle_green_24dp.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable/ic_error_circle_outline_red_24dp.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/drawable/ic_error_circle_outline_red_24dp.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable/ic_info_outline_white_24dp.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/drawable/ic_info_outline_white_24dp.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable/ic_lock_open_white_24dp.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/drawable/ic_lock_open_white_24dp.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/layout/activity_main.xml,Deepak PK,2020-03-11T09:28:40Z,e221a52b1e2ec3b0bb5c7d1fa660daa38fc16cf9
+app/src/main/res/layout/activity_main.xml,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/main/res/layout/activity_main.xml,Daniel Kutik,2019-11-16T02:39:54Z,1ea425289fbd480147be2e584def97b2f89497ad
+app/src/main/res/layout/activity_main.xml,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/src/main/res/layout/activity_main.xml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/src/main/res/layout/activity_main.xml,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+app/src/main/res/layout/activity_main.xml,Matthew Rollings,2017-03-24T13:41:16Z,e8c54eca9e643d6ec93064ed4a15254a14685981
+app/src/main/res/layout/activity_main.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2015-09-16T12:14:10Z,7d5eb66fd85ca9c7fcbf8275e9bff713271352b7
+app/src/main/res/layout/activity_main.xml,Matthew Rollings,2015-06-30T15:06:34Z,8ea9eb2e5ee6a9319afb97769bfd5b97c57d6414
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2015-06-30T14:59:24Z,18bbac8b71f7cb483cfcb7330609c8dbf07d911a
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+app/src/main/res/layout/activity_main.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/layout/item_root_check.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/layout/item_root_check.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/menu/menu_main.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/menu/menu_main.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/menu/menu_main.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/menu/menu_main.xml,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+app/src/main/res/menu/menu_main.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/values/colors.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/values/colors.xml,Scott Alexander-Bown,2016-07-01T14:26:07Z,62ac3a76f6a0052b844c9771253b80dfd4558101
+app/src/main/res/values/colors.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/values/colors.xml,Scott Alexander-Bown,2015-09-16T12:14:10Z,7d5eb66fd85ca9c7fcbf8275e9bff713271352b7
+app/src/main/res/values/dimens.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/values/dimens.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/values/dimens.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/values/dimens.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/values/strings.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/values/strings.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/values/strings.xml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/src/main/res/values/strings.xml,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+app/src/main/res/values/strings.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/values/strings.xml,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+app/src/main/res/values/strings.xml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/src/main/res/values/strings.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/values/styles.xml,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+app/src/main/res/values/styles.xml,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/main/res/values/styles.xml,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/src/main/res/values/styles.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/values/styles.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+rootbeerlib/src/main/cpp/CMakeLists.txt,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+rootbeerlib/src/main/cpp/CMakeLists.txt,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/Utils.java,Scott Alexander-Bown,2024-09-12T10:16:21Z,52470e427026fda0b134e7680d8301636682deee
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/Utils.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/Utils.java,Matthew Rollings,2019-03-14T12:24:58Z,8b985d927ff18acc804440a84c6d2b5efee0c6d9
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/Utils.java,Scott Alexander-Bown,2016-03-16T14:05:46Z,a649adb07c171387fbe20e468886c7a36ebfacd6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/Utils.java,Mohammed Ezzat,2016-03-15T13:13:43Z,bb880410733bca57af216d56f2e2c8aec4626907
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/Utils.java,Scott Alexander-Bown,2015-06-30T14:14:08Z,4926749156fbd8e1d48ec713aaf1269e84e8b6b5
+gradle-mvn-push.gradle,Artsem Kurantsou,2024-08-05T19:38:36Z,34a6b47d6e3ea308e84122ab586ca9db007040e5
+gradle-mvn-push.gradle,Scott Alexander-Bown,2020-03-16T11:44:07Z,d5d331191ab7da8710ec47b9ce9ea12ca8998373
+gradle/wrapper/gradle-wrapper.jar,Artsem Kurantsou,2024-08-04T21:38:30Z,d932b8083c29f96535e7fb62eff94bea27cbdbf7
+gradle/wrapper/gradle-wrapper.jar,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+gradle/wrapper/gradle-wrapper.jar,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+gradle/wrapper/gradle-wrapper.jar,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+gradle/wrapper/gradle-wrapper.jar,Frieder Bluemle,2017-05-11T16:31:26Z,cc031400609f12f9026ff2fed18122696f4d6436
+gradle/wrapper/gradle-wrapper.jar,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+gradlew,Artsem Kurantsou,2024-08-04T21:38:30Z,d932b8083c29f96535e7fb62eff94bea27cbdbf7
+gradlew,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+gradlew,Frieder Bluemle,2017-05-11T16:31:26Z,cc031400609f12f9026ff2fed18122696f4d6436
+gradlew,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+gradlew.bat,Artsem Kurantsou,2024-08-04T21:38:30Z,d932b8083c29f96535e7fb62eff94bea27cbdbf7
+gradlew.bat,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+gradlew.bat,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+gradlew.bat,Frieder Bluemle,2017-05-11T16:31:26Z,cc031400609f12f9026ff2fed18122696f4d6436
+gradlew.bat,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/build.gradle,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+app/build.gradle,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+app/build.gradle,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+app/build.gradle,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/build.gradle,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/build.gradle,mat,2020-03-11T09:38:15Z,5b8d79b58153719f135b7e22557801174c4b192d
+app/build.gradle,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+app/build.gradle,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+app/build.gradle,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/build.gradle,Daniel Kutik,2019-11-16T02:45:47Z,d1513cad35471a37772e443d732cdd71652ec2b9
+app/build.gradle,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/build.gradle,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+app/build.gradle,Matthew Rollings,2018-06-14T14:54:13Z,834b9e836350dabd7195e4779da0b46bd8ba7265
+app/build.gradle,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+app/build.gradle,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+app/build.gradle,Scott Alexander-Bown,2017-03-29T11:25:16Z,938802ea0bccba79a241794bba034d0e19223b40
+app/build.gradle,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+app/build.gradle,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+app/build.gradle,Matthew Rollings,2016-08-31T13:03:09Z,40fc4f7117807f40cf3a9160945a8e2eae76fecd
+app/build.gradle,Sergey Valiulik,2016-07-07T08:48:51Z,a2bfc271b8003d2cab6e0a570b9285a2a703226b
+app/build.gradle,Scott Alexander-Bown,2016-07-01T20:14:26Z,0303b365a975e25e30feb22db0d38c203dc1dd9f
+app/build.gradle,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/build.gradle,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+app/build.gradle,Scott Alexander-Bown,2015-09-16T12:14:10Z,7d5eb66fd85ca9c7fcbf8275e9bff713271352b7
+app/build.gradle,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/build.gradle,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+build.gradle,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+build.gradle,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+build.gradle,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+build.gradle,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+build.gradle,Matthew Rollings,2020-02-08T21:35:00Z,46abc675f009a8e966d4f131b2ce4cd3b8aae01a
+build.gradle,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+build.gradle,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+build.gradle,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+build.gradle,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+build.gradle,mat,2020-01-28T12:31:03Z,86a8555a530bb93055031b2a45fc68c867a94c45
+build.gradle,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+build.gradle,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+build.gradle,Matthew Rollings,2018-06-14T14:54:13Z,834b9e836350dabd7195e4779da0b46bd8ba7265
+build.gradle,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+build.gradle,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+build.gradle,Frieder Bluemle,2017-08-19T16:20:33Z,0f9c169454010de9080427d645f491867856e376
+build.gradle,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+build.gradle,Frieder Bluemle,2017-05-11T16:32:04Z,295ee0c51f1f9626ce2d2a0eb8982522173b1073
+build.gradle,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+build.gradle,Scott Alexander-Bown,2017-03-24T14:09:59Z,e67a28d56243e609a889864efd1a1edd116c1c02
+build.gradle,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+build.gradle,Matthew Rollings,2016-08-31T13:03:09Z,40fc4f7117807f40cf3a9160945a8e2eae76fecd
+build.gradle,Sergey Valiulik,2016-07-07T08:48:51Z,a2bfc271b8003d2cab6e0a570b9285a2a703226b
+build.gradle,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+build.gradle,Scott Alexander-Bown,2016-05-17T15:21:28Z,adb1e4095f76bff47ae3473d8984780ed07970a7
+build.gradle,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+build.gradle,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+dependencies.gradle,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+dependencies.gradle,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+dependencies.gradle,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+rootbeerlib/build.gradle,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+rootbeerlib/build.gradle,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+rootbeerlib/build.gradle,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/build.gradle,Scott Alexander-Bown,2020-03-16T11:44:07Z,d5d331191ab7da8710ec47b9ce9ea12ca8998373
+rootbeerlib/build.gradle,Matthew Rollings,2020-02-08T21:35:00Z,46abc675f009a8e966d4f131b2ce4cd3b8aae01a
+rootbeerlib/build.gradle,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/build.gradle,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+rootbeerlib/build.gradle,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+rootbeerlib/build.gradle,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+rootbeerlib/build.gradle,mat,2020-01-28T12:31:03Z,86a8555a530bb93055031b2a45fc68c867a94c45
+rootbeerlib/build.gradle,Daniel Kutik,2019-11-16T02:45:47Z,d1513cad35471a37772e443d732cdd71652ec2b9
+rootbeerlib/build.gradle,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+rootbeerlib/build.gradle,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/build.gradle,Matthew Rollings,2018-05-11T16:03:38Z,5749669d07112318e55c8ca03e02b5f364278126
+rootbeerlib/build.gradle,Matthew Rollings,2018-05-11T16:01:52Z,41cbbf212ffc0d69d6c75b1f11f78a73fe1cc2c3
+rootbeerlib/build.gradle,Matthew Rollings,2018-05-11T13:34:50Z,4cfbc0456b7d7b7c3b6b5f841f5472ba1a75ce32
+rootbeerlib/build.gradle,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/build.gradle,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/build.gradle,Matthew Rollings,2018-05-11T11:04:52Z,72bf1ce12f2408db8bef259d480335eb1ededfeb
+rootbeerlib/build.gradle,matthew,2017-10-31T18:57:32Z,279ab654aeadad80119abf615076b22eb07f2029
+rootbeerlib/build.gradle,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/build.gradle,Antonio,2017-05-02T11:42:25Z,eef9ebb934ce2db3ca52c46e76dd730b3546626a
+rootbeerlib/build.gradle,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/build.gradle,Antonio,2017-05-02T11:42:25Z,33396f1b15d6172f60fd2140ba5cd3c736efd792
+rootbeerlib/build.gradle,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/build.gradle,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/build.gradle,Matthew Rollings,2016-08-31T13:03:09Z,40fc4f7117807f40cf3a9160945a8e2eae76fecd
+rootbeerlib/build.gradle,Sergey Valiulik,2016-07-07T08:48:51Z,a2bfc271b8003d2cab6e0a570b9285a2a703226b
+rootbeerlib/build.gradle,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+rootbeerlib/build.gradle,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+settings.gradle,Artsem Kurantsou,2024-08-04T21:18:36Z,6428bc8b8e6e667ae722141ae4cb1e097adaeceb
+settings.gradle,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+settings.gradle,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+rootbeerlib/src/main/AndroidManifest.xml,Artsem Kurantsou,2024-08-04T19:40:34Z,4423a92931a31cd0b64c3872814b47a79c0fefc3
+rootbeerlib/src/main/AndroidManifest.xml,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/AndroidManifest.xml,Scott Alexander-Bown,2015-10-13T08:41:54Z,3794ae715b363a2b392b6b9ecb7d8be7a79fb073
+rootbeerlib/src/main/AndroidManifest.xml,Alessandro Yuichi Okimoto,2015-10-06T08:56:57Z,a469f1b4cc3b22aa1fe7e9b1cbfdce2321ab35b5
+rootbeerlib/src/main/AndroidManifest.xml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Matthew Rollings,2021-05-24T07:35:11Z,4adecf81fb4bddd831f6c12cf7dcec80b012a6c5
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Matthew Rollings,2019-03-14T12:24:58Z,8b985d927ff18acc804440a84c6d2b5efee0c6d9
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Matthew Rollings,2017-03-29T11:18:37Z,1d91999332432d5bb85facfb184fa5b525a8667c
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Matthew Rollings,2015-06-26T15:57:05Z,13187afc81827b88c2996dd900a45ccb0eef6132
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeerNative.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+changes.md,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+changes.md,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+changes.md,Scott Alexander-Bown,2021-05-04T06:47:42Z,2989cba895e9b120bf4e58e5acc6de094e9af7f5
+changes.md,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+changes.md,mat,2020-02-04T11:42:07Z,dbac3d0c93046b7e2412ef1825188060a2820c80
+changes.md,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+changes.md,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+changes.md,Scott Alexander-Bown,2017-03-29T11:25:16Z,938802ea0bccba79a241794bba034d0e19223b40
+rootbeerlib/src/main/cpp/toolChecker.cpp,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/cpp/toolChecker.h,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jni/Android.mk,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jni/Android.mk,Roberto Gonzalez,2020-07-17T08:05:44Z,08d57fa9589b952e92724032adcc907ed41a321d
+rootbeerlib/src/main/jni/Android.mk,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/src/main/jni/Android.mk,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/src/main/jni/Android.mk,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jni/Android.mk,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jni/Application.mk,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jni/Application.mk,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jni/Application.mk,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jni/Application.mk,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jni/Application.mk,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/src/main/jni/Application.mk,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/src/main/jni/Application.mk,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jni/Application.mk,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2018-05-11T16:01:52Z,41cbbf212ffc0d69d6c75b1f11f78a73fe1cc2c3
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,Matthew Rollings,2016-03-14T17:18:04Z,2d62e9523718a3a08d980d33b906e4cc3dc3a58b
+rootbeerlib/src/main/jniLibs/arm64-v8a/libtool-checker.so,biddster,2016-03-07T14:21:36Z,9bc50ad8a67fdfc0c888d9c05024be1d873c1235
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2018-05-11T16:01:52Z,41cbbf212ffc0d69d6c75b1f11f78a73fe1cc2c3
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2015-06-26T16:10:45Z,e026001047d79e95c1d2818e3ad93937ee1a982c
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2018-05-11T16:01:52Z,41cbbf212ffc0d69d6c75b1f11f78a73fe1cc2c3
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/src/main/jniLibs/x86/libtool-checker.so,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Scott Alexander-Bown,2021-05-22T13:42:21Z,2fae04b08146f14f688f85bbe6113ee340a3c337
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Scott Alexander-Bown,2021-05-21T14:40:38Z,88dbbd2328a28541740b00bff818b5fcba21da40
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,mat,2020-02-04T13:41:34Z,2f8e6d7922d00a36958cf398795f7f979133cb21
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2018-05-11T16:01:52Z,41cbbf212ffc0d69d6c75b1f11f78a73fe1cc2c3
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,Matthew Rollings,2016-03-14T17:18:04Z,2d62e9523718a3a08d980d33b906e4cc3dc3a58b
+rootbeerlib/src/main/jniLibs/x86_64/libtool-checker.so,biddster,2016-03-07T14:21:36Z,9bc50ad8a67fdfc0c888d9c05024be1d873c1235
+app/src/main/ic_launcher-playstore.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-hdpi/ic_launcher.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-hdpi/ic_launcher.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/mipmap-hdpi/ic_launcher.png,Matthew Rollings,2015-06-26T15:59:58Z,3fff103d4051084645c054dd00b76688b93d6307
+app/src/main/res/mipmap-hdpi/ic_launcher.png,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-hdpi/ic_launcher_round.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-mdpi/ic_launcher.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-mdpi/ic_launcher.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/mipmap-mdpi/ic_launcher.png,Matthew Rollings,2015-06-26T15:59:58Z,3fff103d4051084645c054dd00b76688b93d6307
+app/src/main/res/mipmap-mdpi/ic_launcher.png,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-mdpi/ic_launcher_round.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,Matthew Rollings,2015-06-26T15:59:58Z,3fff103d4051084645c054dd00b76688b93d6307
+app/src/main/res/mipmap-xhdpi/ic_launcher.png,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,Matthew Rollings,2015-06-26T15:59:58Z,3fff103d4051084645c054dd00b76688b93d6307
+app/src/main/res/mipmap-xxhdpi/ic_launcher.png,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,Matthew Rollings,2015-06-26T15:59:58Z,3fff103d4051084645c054dd00b76688b93d6307
+app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/res/values/ic_launcher_background.xml,Scott Alexander-Bown,2021-05-08T16:42:23Z,eff8e8943aadbfd04abf16112a99dd92a93b4a5f
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Daniel Kutik,2019-11-16T02:39:54Z,1ea425289fbd480147be2e584def97b2f89497ad
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Matthew Rollings,2019-03-14T12:24:58Z,8b985d927ff18acc804440a84c6d2b5efee0c6d9
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Matthew Rollings,2018-03-20T17:57:33Z,1a87fc43254349a7bfe72a8e57e8aa2662f07130
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,altvnv,2018-03-16T16:42:19Z,bfba45649d5b94d4843443dcbddaab40c88132e6
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Matthew Rollings,2017-03-29T11:18:37Z,1d91999332432d5bb85facfb184fa5b525a8667c
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Matthew Rollings,2017-02-15T12:53:36Z,55a4c8f28bf53e479a485fb9ba44279144f6526e
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Scott Alexander-Bown,2016-07-01T20:13:06Z,4a2529a807bf4de31211e622a102410eb9bd995b
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Scott Alexander-Bown,2016-07-01T14:25:44Z,8fe8cf3c9e76b7eaabc3d7732ab04ab2dc8e8c1c
+app/src/main/java/com/scottyab/rootbeer/sample/CheckRootTask.java,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Matthew Rollings,2017-03-24T13:41:16Z,e8c54eca9e643d6ec93064ed4a15254a14685981
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2016-07-01T20:13:52Z,8156ec0fa01ec4a37760f0f49f9aa0497232827a
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2016-04-01T15:04:36Z,8aeacefda0459f28a1f18e29c0ec4a5000a8aff4
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Mohammed Ezzat,2016-03-16T14:14:44Z,9709a8dbb7607a976334d0433687dc1ddaa56de5
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2015-09-16T12:14:10Z,7d5eb66fd85ca9c7fcbf8275e9bff713271352b7
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2015-06-30T14:45:12Z,9bb704339eddab021e2c54e1df2aea72a8950ebb
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2015-06-30T14:14:08Z,4926749156fbd8e1d48ec713aaf1269e84e8b6b5
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+app/src/main/java/com/scottyab/rootbeer/sample/MainActivity.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Daniel Kutik,2019-11-16T02:39:54Z,1ea425289fbd480147be2e584def97b2f89497ad
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Frieder Bluemle,2017-05-11T16:55:33Z,4d3da918778eabdf01fd0fbebefcb04edc4aca32
+app/src/main/java/com/scottyab/rootbeer/sample/TextViewFont.java,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-hdpi/ic_info_outline_white_18dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-hdpi/ic_info_outline_white_18dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-hdpi/ic_info_outline_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-hdpi/ic_info_outline_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-hdpi/ic_info_outline_white_36dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-hdpi/ic_info_outline_white_36dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-hdpi/ic_lock_open_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-hdpi/ic_lock_open_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-mdpi/ic_info_outline_white_18dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-mdpi/ic_info_outline_white_18dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-mdpi/ic_info_outline_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-mdpi/ic_info_outline_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-mdpi/ic_info_outline_white_36dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-mdpi/ic_info_outline_white_36dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-mdpi/ic_lock_open_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-mdpi/ic_lock_open_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_cross_red_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xhdpi/ic_cross_red_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_info_outline_white_18dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xhdpi/ic_info_outline_white_18dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_info_outline_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xhdpi/ic_info_outline_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_info_outline_white_36dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xhdpi/ic_info_outline_white_36dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_lock_open_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xhdpi/ic_lock_open_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_tick_green_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xhdpi/ic_tick_green_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxhdpi/ic_info_outline_white_18dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxhdpi/ic_info_outline_white_18dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxhdpi/ic_info_outline_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxhdpi/ic_info_outline_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxhdpi/ic_info_outline_white_36dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxhdpi/ic_info_outline_white_36dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxhdpi/ic_lock_open_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxhdpi/ic_lock_open_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxxhdpi/ic_info_outline_white_18dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxxhdpi/ic_info_outline_white_18dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxxhdpi/ic_info_outline_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxxhdpi/ic_info_outline_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxxhdpi/ic_info_outline_white_36dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxxhdpi/ic_info_outline_white_36dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxxhdpi/ic_lock_open_white_24dp.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable-xxxhdpi/ic_lock_open_white_24dp.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable/pint_glass.png,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/drawable/pint_glass.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/layout/content_main.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/layout/content_main.xml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/src/main/res/layout/content_main.xml,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+app/src/main/res/layout/content_main.xml,Scott Alexander-Bown,2016-07-01T20:13:52Z,8156ec0fa01ec4a37760f0f49f9aa0497232827a
+app/src/main/res/layout/content_main.xml,Scott Alexander-Bown,2016-07-01T14:26:07Z,62ac3a76f6a0052b844c9771253b80dfd4558101
+app/src/main/res/layout/content_main.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/values-w820dp/dimens.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/values-w820dp/dimens.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/values-w820dp/dimens.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/res/values/attrs.xml,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+app/src/main/res/values/attrs.xml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/src/main/res/values/attrs.xml,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+app/src/main/res/values/attrs.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Fi5t,2020-07-15T20:47:49Z,b71502a78055e12227f83359cda7d51874e312de
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2020-01-30T16:17:56Z,6d58c00489d5c8f402b7834f7380b4c190a05333
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,mat,2020-01-30T13:09:02Z,4dc3b789a6ef07fe1e50352739f9a41d0df750e1
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2020-01-30T13:05:03Z,6c29d4021ce9f54f12a417585f34b466797c0fb0
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,mat,2020-01-28T14:06:12Z,d1b40829bf88d238dc0f83214c4208c7eef407ad
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Ivan Vlasov,2019-12-09T10:32:18Z,59c387ef07075c5919f95569cbcd513c8a8f7c4a
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2019-03-14T12:24:58Z,8b985d927ff18acc804440a84c6d2b5efee0c6d9
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2018-03-20T17:57:33Z,1a87fc43254349a7bfe72a8e57e8aa2662f07130
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,altvnv,2018-03-16T16:42:19Z,bfba45649d5b94d4843443dcbddaab40c88132e6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,altvnv,2018-03-16T12:02:21Z,6b0362df982ca091d8ddb19d6055e5427868bb09
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,altvnv,2018-03-16T11:36:53Z,6ff8b25974c991ab55948fbe0664ab423f3a0c7b
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2017-03-24T13:30:47Z,22c503f888ca7c1fea110f310593b2e60d333797
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2016-03-16T14:05:46Z,a649adb07c171387fbe20e468886c7a36ebfacd6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Mohammed Ezzat,2016-03-15T13:13:43Z,bb880410733bca57af216d56f2e2c8aec4626907
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2015-09-16T12:13:36Z,3cb4504b4013738a03485e1f8541c0b17eab102c
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2015-06-30T15:06:34Z,8ea9eb2e5ee6a9319afb97769bfd5b97c57d6414
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2015-06-30T14:59:48Z,e1741cf2dcd0653649df59001601e41180062c2e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Matthew Rollings,2015-06-30T13:40:46Z,13ad8c722a871ebeaf6f0da5b3d8067b4be94d64
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2015-06-29T13:06:59Z,ec2427eb932e87ee0397d7a471997eb2fbb0b9fd
+rootbeerlib/src/main/java/com/scottyab/rootbeer/Const.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Scott Alexander-Bown,2021-05-08T14:18:37Z,3163211e242e6310117c5c92dfe4f0c6c7cc18b2
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2020-02-03T20:42:27Z,87f301992a28d6edb1b360d66cb93949ea1bbcfb
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,mat,2020-01-30T16:12:36Z,94b0dddab9f3fd26ce77f09db64598566eb863c3
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2020-01-30T13:05:20Z,53b32c3371fb5cdcf2f1dba3620cfc4fa95b0ffc
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,mat,2020-01-28T13:03:18Z,b8986907f154b243184862a3766a4c6c7b3a4271
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2019-03-14T12:24:58Z,8b985d927ff18acc804440a84c6d2b5efee0c6d9
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2018-05-11T13:16:33Z,e820055a226cd2c5cdb427b80f264bb9b1384ccf
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,Matthew Rollings,2018-05-11T11:04:52Z,72bf1ce12f2408db8bef259d480335eb1ededfeb
+rootbeerlib/src/test/java/com/scottyab/rootbeer/RootBeerTest.java,matthew,2017-10-31T18:57:32Z,279ab654aeadad80119abf615076b22eb07f2029
+rootbeerlib/src/main/res/values/strings.xml,Stefan M,2020-07-22T11:25:49Z,db127ad336689e4b1b8de8f060c44de04163c2d6
+rootbeerlib/src/main/res/values/strings.xml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Slim Namouchi,2020-07-21T13:19:44Z,f9ec6c9ab1e6ee1ff1274f6bfe3aa1ba7f4f68f1
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2020-07-21T13:10:44Z,bb43b749ed81657ee8a2bdcfe0770e4499966a36
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,mat,2020-02-07T09:43:09Z,89cd69abb034c007a4ee8e3be7baae7f7b5de37e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Daniel Kutik,2020-01-31T00:54:28Z,a00e3f7b65dfb8b9de43c2f265dccdee989bd790
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2020-01-30T13:05:20Z,53b32c3371fb5cdcf2f1dba3620cfc4fa95b0ffc
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2020-01-30T13:05:03Z,6c29d4021ce9f54f12a417585f34b466797c0fb0
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,mat,2020-01-28T14:06:12Z,d1b40829bf88d238dc0f83214c4208c7eef407ad
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,mat,2020-01-28T13:03:18Z,b8986907f154b243184862a3766a4c6c7b3a4271
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,mat,2020-01-28T12:41:49Z,0ff04d397ee8f7d336dcc29c5717d996552f5f2c
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Ivan Vlasov,2019-12-09T10:32:18Z,59c387ef07075c5919f95569cbcd513c8a8f7c4a
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2019-03-14T12:24:58Z,8b985d927ff18acc804440a84c6d2b5efee0c6d9
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2018-05-11T11:04:28Z,77919fc8cb4683bc218af4d068cb68d1267d8461
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2018-05-11T10:59:44Z,8019212fccc48c618f7dd335ee909e9717cd7385
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2018-03-20T17:57:33Z,1a87fc43254349a7bfe72a8e57e8aa2662f07130
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,altvnv,2018-03-16T16:49:07Z,d3a3cf91bc4f60da7a07336b9ea33e9ae25fa9a6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,altvnv,2018-03-16T16:42:19Z,bfba45649d5b94d4843443dcbddaab40c88132e6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,altvnv,2018-03-16T12:14:23Z,1853c45fc9d72160eb855613a2c906f1186e8a7f
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-09-29T08:23:05Z,476f81fd38954a9452886c1dc6401db688aaf871
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Frieder Bluemle,2017-08-19T16:20:33Z,0f9c169454010de9080427d645f491867856e376
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Ali Waseem,2017-08-11T15:34:54Z,4151dc37a82a28da94ee4bfed5fb679820d7233a
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,LeonKarabchevsky,2017-06-11T14:34:20Z,797d3950442d64836fffa78df03ffdf963f74a5b
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,BIOCATCH\Leon.Karabchevsky,2017-06-07T07:53:52Z,65c7647ffbbe013c11e5862b7ab52307ca6d5dfe
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-05-12T21:21:12Z,aad7a2b1754a1aeefa2101688c24c2918fd257ef
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,vyas,2017-05-10T19:44:29Z,68943207c5de1bea38b46b073fce9af595a3c6cd
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-03-29T11:18:37Z,1d91999332432d5bb85facfb184fa5b525a8667c
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-03-24T16:11:58Z,91e0a1137bb78c1e33e209ca0cd3f8946f8682fe
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-03-24T13:31:19Z,51151efbd9a53a88a01425f02bc46f55156cbda2
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-03-13T22:05:11Z,82fb875698341f468a5a067cc533a3479b35baf4
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2017-02-15T12:53:36Z,55a4c8f28bf53e479a485fb9ba44279144f6526e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,leocadiotine,2016-09-14T21:25:21Z,4b04449da08a200e04cc5d0d341ffc06f8e251ab
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2016-05-17T15:20:15Z,7bb978d2c6e2a4c9d30589b835f7799e3e9ba47f
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2016-04-18T16:36:03Z,ed600d02aa5bd2dfc91c3df1987eaf35be5f2a85
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2016-03-16T14:05:46Z,a649adb07c171387fbe20e468886c7a36ebfacd6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Mohammed Ezzat,2016-03-15T13:13:43Z,bb880410733bca57af216d56f2e2c8aec4626907
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-12-30T16:22:10Z,0d0e576029c4120050378f48ac3d4d513146139f
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2015-12-22T10:17:02Z,74f3a20e365567dfe881d83fae6ec354cabc9c9b
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2015-12-22T10:11:09Z,f159dd1b19a022ff8e07848b56fd49582cb6cf7d
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-12-22T09:06:26Z,096cee7f72635574fb5f07a97d15590e4eabaec3
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2015-12-21T20:44:58Z,08f3cdd79168aafeeadff5b14bc329f140af2bf8
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2015-12-21T20:43:55Z,322560d3be1bb8cfe27d1b66175813f6f21b46bb
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-06-30T14:45:12Z,9bb704339eddab021e2c54e1df2aea72a8950ebb
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-06-30T14:14:08Z,4926749156fbd8e1d48ec713aaf1269e84e8b6b5
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-06-29T13:06:59Z,ec2427eb932e87ee0397d7a471997eb2fbb0b9fd
+rootbeerlib/src/main/java/com/scottyab/rootbeer/RootBeer.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+art/RootBeer-tv-graphic.png,mat,2020-03-11T09:38:15Z,5b8d79b58153719f135b7e22557801174c4b192d
+art/tv-1.png,mat,2020-03-11T09:38:15Z,5b8d79b58153719f135b7e22557801174c4b192d
+art/tv-2.png,mat,2020-03-11T09:38:15Z,5b8d79b58153719f135b7e22557801174c4b192d
+art/tv-3.png,mat,2020-03-11T09:38:15Z,5b8d79b58153719f135b7e22557801174c4b192d
+art/sticker.png,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+art/sticker.png,mat,2020-02-04T11:41:46Z,64fe2f70a91e5e3499280eac1adedf29aaf1a609
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Matthew Rollings,2020-02-07T14:44:11Z,c7ab1a6203f44ba19aea07f37681ae34e7a66204
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,mat,2020-02-07T09:43:09Z,89cd69abb034c007a4ee8e3be7baae7f7b5de37e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Matthew Rollings,2018-05-11T11:04:52Z,72bf1ce12f2408db8bef259d480335eb1ededfeb
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,matthew,2017-10-31T18:57:32Z,279ab654aeadad80119abf615076b22eb07f2029
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Frieder Bluemle,2017-08-19T16:20:33Z,0f9c169454010de9080427d645f491867856e376
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Matthew Rollings,2017-02-15T12:53:36Z,55a4c8f28bf53e479a485fb9ba44279144f6526e
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Scott Alexander-Bown,2016-03-16T14:05:46Z,a649adb07c171387fbe20e468886c7a36ebfacd6
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Mohammed Ezzat,2016-03-15T13:13:43Z,bb880410733bca57af216d56f2e2c8aec4626907
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Scott Alexander-Bown,2015-06-26T18:48:49Z,8bbd38050b4a84ac1084f5c98197fec822c09c39
+rootbeerlib/src/main/java/com/scottyab/rootbeer/util/QLog.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+.gitattributes,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+.gitattributes,Daniel Kutik,2019-11-16T02:39:54Z,1ea425289fbd480147be2e584def97b2f89497ad
+.gitignore,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+.gitignore,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+.gitignore,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+.gitignore,Frieder Bluemle,2017-05-11T16:43:00Z,f84649223a9d0417206b2fe17b23f9f85eb51c36
+.gitignore,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+.gitignore,Scott Alexander-Bown,2017-03-24T14:15:39Z,4318323bf59f6cf10f0dca7c5d6ab287365224a2
+.gitignore,Scott Alexander-Bown,2017-03-24T14:12:34Z,11eb900c19a4892b16b43d94be31c08783ae5da3
+.gitignore,Scott Alexander-Bown,2016-07-01T20:13:06Z,4a2529a807bf4de31211e622a102410eb9bd995b
+.gitignore,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.gitignore,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+.gitignore,Scott Alexander-Bown,2015-06-30T16:07:59Z,a29f1f006980bcae782c9d8aaa9dc539a5ad1432
+.gitignore,Scott Alexander-Bown,2015-06-19T09:06:26Z,3b8b1938ecc365526f00c567ba14d0ca9a83c4fc
+.gitignore,Scott Alexander-Bown,2015-06-19T09:05:57Z,434ba09c7af9ca1982869ca8025d8bd98a75e0e8
+.gitignore,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.gitignore,Scott Alexander-Bown,2015-06-19T09:01:56Z,18f04e8a7c0888f0f3dfa90f25ab52ceb13c4278
+app/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+app/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Daniel Kutik,2019-11-16T02:45:47Z,d1513cad35471a37772e443d732cdd71652ec2b9
+app/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+app/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+app/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Matthew Rollings,2020-02-03T20:42:40Z,7815ef83b8b88b1ef1fab3ea30f4c8d7712dff19
+rootbeerlib/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Daniel Kutik,2019-11-16T02:45:47Z,d1513cad35471a37772e443d732cdd71652ec2b9
+rootbeerlib/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Daniel Kutik,2019-11-16T02:34:24Z,94e8c24b687b69b04c1910c22aa224f8e7fd5f3d
+rootbeerlib/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/src/androidTest/java/com/scottyab/rootbeer/ApplicationTest.java,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/libs/armeabi/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+app/libs/armeabi/libtool-checker.so,Matthew Rollings,2018-05-11T16:01:52Z,41cbbf212ffc0d69d6c75b1f11f78a73fe1cc2c3
+app/libs/armeabi/libtool-checker.so,Matthew Rollings,2015-06-26T14:32:45Z,bb1d88bbf5565c9836759be9d9b04ffe62ff4e8b
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/src/main/jniLibs/armeabi/libtool-checker.so,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/src/main/jniLibs/mips/libtool-checker.so,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,Matthew Rollings,2018-06-14T15:53:38Z,6d1e100ae937d1180a591792ff52c5446a302023
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,eff3329618c9b0ad1b7f782383be323183dc665a
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,Matthew Rollings,2018-05-11T12:00:38Z,7419587c693ce2e6758a71528538b7c989bd9db9
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,Matthew Rollings,2016-03-14T17:18:04Z,2d62e9523718a3a08d980d33b906e4cc3dc3a58b
+rootbeerlib/src/main/jniLibs/mips64/libtool-checker.so,biddster,2016-03-07T14:21:36Z,9bc50ad8a67fdfc0c888d9c05024be1d873c1235
+LICENSE,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+LICENSE,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+LICENSE,Scott Alexander-Bown,2015-06-19T09:05:57Z,434ba09c7af9ca1982869ca8025d8bd98a75e0e8
+LICENSE,Scott Alexander-Bown,2015-06-19T09:01:56Z,18f04e8a7c0888f0f3dfa90f25ab52ceb13c4278
+app/.gitignore,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/.gitignore,Frieder Bluemle,2017-05-11T16:43:00Z,f84649223a9d0417206b2fe17b23f9f85eb51c36
+app/.gitignore,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/app.iml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+app/app.iml,Frieder Bluemle,2017-05-11T16:56:16Z,2d2ca087a02b50d2e6eb53da7b4968c4e64f4da9
+app/app.iml,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+app/app.iml,Scott Alexander-Bown,2017-03-24T14:15:39Z,4318323bf59f6cf10f0dca7c5d6ab287365224a2
+app/app.iml,Matthew Rollings,2017-03-24T13:31:19Z,51151efbd9a53a88a01425f02bc46f55156cbda2
+app/app.iml,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+app/app.iml,Matthew Rollings,2017-02-15T12:53:36Z,55a4c8f28bf53e479a485fb9ba44279144f6526e
+app/app.iml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/app.iml,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+app/app.iml,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+app/app.iml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/app.iml,Matthew Rollings,2015-06-26T14:41:45Z,bd5268a74beb21f2a98c3f59ea717dcd35680349
+app/app.iml,Scott Alexander-Bown,2015-06-19T17:20:07Z,2451f96910adb976392c74b42e9fca40b842c60b
+app/app.iml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+rootbeer.iml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeer.iml,Frieder Bluemle,2017-05-11T16:56:16Z,2d2ca087a02b50d2e6eb53da7b4968c4e64f4da9
+rootbeer.iml,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+rootbeer.iml,Matthew Rollings,2017-03-24T13:31:19Z,51151efbd9a53a88a01425f02bc46f55156cbda2
+rootbeer.iml,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeer.iml,Matthew Rollings,2017-02-15T12:53:36Z,55a4c8f28bf53e479a485fb9ba44279144f6526e
+rootbeer.iml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+rootbeerlib/.gitignore,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/.gitignore,Frieder Bluemle,2017-05-11T16:43:00Z,f84649223a9d0417206b2fe17b23f9f85eb51c36
+rootbeerlib/.gitignore,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/.gitignore,Scott Alexander-Bown,2015-06-30T16:26:11Z,8bcc04b06d621b1f56aca2827f57e4b565ad2669
+rootbeerlib/.gitignore,Scott Alexander-Bown,2015-06-30T16:07:59Z,a29f1f006980bcae782c9d8aaa9dc539a5ad1432
+rootbeerlib/.gitignore,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/rootbeerlib.iml,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/rootbeerlib.iml,Frieder Bluemle,2017-05-11T16:56:16Z,2d2ca087a02b50d2e6eb53da7b4968c4e64f4da9
+rootbeerlib/rootbeerlib.iml,Scott Alexander-Bown,2017-03-24T14:16:12Z,b09e4cbd78cb1acaadb0bbbd5407163857865e3e
+rootbeerlib/rootbeerlib.iml,Scott Alexander-Bown,2017-03-24T14:15:39Z,4318323bf59f6cf10f0dca7c5d6ab287365224a2
+rootbeerlib/rootbeerlib.iml,Matthew Rollings,2017-03-24T13:31:19Z,51151efbd9a53a88a01425f02bc46f55156cbda2
+rootbeerlib/rootbeerlib.iml,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/rootbeerlib.iml,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/rootbeerlib.iml,Matthew Rollings,2017-02-15T12:53:36Z,55a4c8f28bf53e479a485fb9ba44279144f6526e
+rootbeerlib/rootbeerlib.iml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+rootbeerlib/rootbeerlib.iml,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+rootbeerlib/rootbeerlib.iml,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+rootbeerlib/rootbeerlib.iml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/src/main/jni/toolChecker.cpp,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/src/main/jni/toolChecker.cpp,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/src/main/jni/toolChecker.cpp,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jni/toolChecker.cpp,matthew,2017-03-13T22:55:31Z,1daad8af2f17955409291ff09bdd1c961b656f63
+rootbeerlib/src/main/jni/toolChecker.cpp,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/src/main/jni/toolChecker.h,Matthew Rollings,2017-05-12T21:31:11Z,c3715fc19d306dfce8b4a1a436c3839061148110
+rootbeerlib/src/main/jni/toolChecker.h,Frieder Bluemle,2017-05-11T16:41:00Z,f2ea0bd158f20de2810f98228aea6c6d061ff282
+rootbeerlib/src/main/jni/toolChecker.h,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/src/main/jni/toolChecker.h,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/jni/build.sh,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/jni/build.sh,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/jni/build.sh,Matthew Rollings,2016-03-14T17:18:04Z,2d62e9523718a3a08d980d33b906e4cc3dc3a58b
+rootbeerlib/jni/build.sh,biddster,2016-03-07T14:21:36Z,9bc50ad8a67fdfc0c888d9c05024be1d873c1235
+rootbeerlib/jni/build.sh,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/jni/build.sh,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+rootbeerlib/jni/build.sh,Matthew Rollings,2015-06-26T16:10:45Z,e026001047d79e95c1d2818e3ad93937ee1a982c
+rootbeerlib/jni/build.sh,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/libs/arm64-v8a/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/arm64-v8a/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/arm64-v8a/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/libs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/armeabi-v7a/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/libs/armeabi/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/armeabi/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/libs/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/libs/armeabi/libtool-checker.so,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+rootbeerlib/libs/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/libs/mips/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/mips/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/mips/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/libs/mips64/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/mips64/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/mips64/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/libs/x86/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/x86/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/x86/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/libs/x86_64/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/libs/x86_64/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/libs/x86_64/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/obj/local/armeabi/libstdc++.a,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/obj/local/armeabi/libstdc++.a,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/obj/local/armeabi/libstdc++.a,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/obj/local/armeabi/libtool-checker.so,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/obj/local/armeabi/libtool-checker.so,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/obj/local/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/obj/local/armeabi/libtool-checker.so,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o.d,Matthew Rollings,2017-03-24T14:49:14Z,cfd9e8325845910f06a6d26f51f39fefd7304d36
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o.d,matthew,2017-03-13T22:35:27Z,206753334799b7335506ea639443f68937e434fe
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o.d,Scott Alexander-Bown,2015-06-30T16:35:59Z,22f187d0cab768e3ec2ca7f15d6f5efaae04a366
+rootbeerlib/obj/local/armeabi/objs/tool-checker/toolChecker.o.d,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/jni/toolChecker.cpp,aippisch,2016-09-16T14:04:45Z,43613249a26d72049d8244014e912d5d5818edaa
+rootbeerlib/jni/toolChecker.cpp,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/jni/toolChecker.cpp,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/jni/toolChecker.cpp,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/jni/toolChecker.cpp,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/jni/toolChecker.cpp,Matthew Rollings,2015-06-30T13:04:08Z,12b238f7c8311c8116ef1b9b1b1fdc14f8067bbc
+rootbeerlib/jni/toolChecker.cpp,Scott Alexander-Bown,2015-06-30T12:58:19Z,d12981d9bf2714a463e5ca1b2cf28a5920ea58ac
+rootbeerlib/jni/toolChecker.cpp,Matthew Rollings,2015-06-26T16:10:45Z,e026001047d79e95c1d2818e3ad93937ee1a982c
+rootbeerlib/jni/toolChecker.cpp,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+art/ss_got_root_fail.png,Scott Alexander-Bown,2016-07-01T20:21:13Z,f2468414010fd166847f732b8c7a9c6056d2cb2b
+art/ss_no_root_pass.png,Scott Alexander-Bown,2016-07-01T20:21:13Z,f2468414010fd166847f732b8c7a9c6056d2cb2b
+art/ss_no_root_pass.png,Scott Alexander-Bown,2015-09-16T12:37:52Z,d49255b4bfc10b2128a42fb3650e785f673b069e
+art/RootBeer-feature-graphic.png,Scott Alexander-Bown,2016-07-01T20:13:28Z,7f962dcc828f4e6c1f6808e8f6abe12bce5c08d7
+art/RootBeer-feature-graphic.png,Scott Alexander-Bown,2015-09-16T12:37:52Z,d49255b4bfc10b2128a42fb3650e785f673b069e
+art/ss-got-root-fail.png,Scott Alexander-Bown,2016-07-01T20:13:28Z,7f962dcc828f4e6c1f6808e8f6abe12bce5c08d7
+art/ss-got-root-fail.png,Scott Alexander-Bown,2015-09-16T12:37:52Z,d49255b4bfc10b2128a42fb3650e785f673b069e
+art/ss_home_b4_test.png,Scott Alexander-Bown,2016-07-01T20:13:28Z,7f962dcc828f4e6c1f6808e8f6abe12bce5c08d7
+art/ss_info.png,Scott Alexander-Bown,2016-07-01T20:13:28Z,7f962dcc828f4e6c1f6808e8f6abe12bce5c08d7
+art/ss_info.png,Scott Alexander-Bown,2015-09-16T12:37:52Z,d49255b4bfc10b2128a42fb3650e785f673b069e
+.idea/.name,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/.name,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.idea/compiler.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/compiler.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.idea/copyright/profiles_settings.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/copyright/profiles_settings.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.idea/gradle.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/gradle.xml,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+.idea/gradle.xml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+.idea/gradle.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.idea/misc.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/misc.xml,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+.idea/misc.xml,Matthew Rollings,2015-06-26T14:41:45Z,bd5268a74beb21f2a98c3f59ea717dcd35680349
+.idea/misc.xml,Scott Alexander-Bown,2015-06-19T17:20:07Z,2451f96910adb976392c74b42e9fca40b842c60b
+.idea/misc.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.idea/modules.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/modules.xml,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+.idea/modules.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+.idea/runConfigurations.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/runConfigurations.xml,Matthew Rollings,2015-06-26T14:41:45Z,bd5268a74beb21f2a98c3f59ea717dcd35680349
+.idea/runConfigurations.xml,Scott Alexander-Bown,2015-06-19T17:20:07Z,2451f96910adb976392c74b42e9fca40b842c60b
+.idea/vcs.xml,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+.idea/vcs.xml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/assets/SubwayNovella.ttf,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-hdpi/ic_action_github.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-hdpi/ic_action_github.png,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+app/src/main/res/drawable-xhdpi/ic_action_github.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xhdpi/ic_action_github.png,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+app/src/main/res/drawable-xxhdpi/ic_action_github.png,Andy Barber,2016-07-01T14:40:45Z,8970ccf943e064e6fedd929279f0d804b43e6ff2
+app/src/main/res/drawable-xxhdpi/ic_action_github.png,Scott Alexander-Bown,2015-06-29T13:06:14Z,57a0ccf5794e9890e1c438ab1f424401c046341d
+RootChecker.iml,Scott Alexander-Bown,2016-03-14T21:04:13Z,42c409445e5b6735f036fe5d2d48b03ed52df6c1
+RootChecker.iml,Scott Alexander-Bown,2015-06-30T15:51:16Z,204276c36ff84005d7ca0cc4e338688f386cdfb3
+RootChecker.iml,Matthew Rollings,2015-06-26T14:41:45Z,bd5268a74beb21f2a98c3f59ea717dcd35680349
+RootChecker.iml,Scott Alexander-Bown,2015-06-19T17:20:07Z,2451f96910adb976392c74b42e9fca40b842c60b
+RootChecker.iml,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+art/rootbeer-icon-playstore.png,Scott Alexander-Bown,2015-09-16T12:37:52Z,d49255b4bfc10b2128a42fb3650e785f673b069e
+art/rootbeerjesus.png,Scott Alexander-Bown,2015-06-30T15:31:31Z,d25330ca21a2dab82f0433060e3fc79ff5a68c84
+rootbeerlib/jni/toolChecker.h,Scott Alexander-Bown,2015-06-30T14:45:20Z,8cb5e85b11a596ca68e2e099a51780c277ca4bfc
+rootbeerlib/jni/toolChecker.h,Matthew Rollings,2015-06-30T14:36:54Z,2920f344669151ddcc7ef624d1c1ecc0ad878ba5
+rootbeerlib/jni/toolChecker.h,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/jni/toolChecker.h,Matthew Rollings,2015-06-30T14:14:02Z,e9511c315e1ea80769b734483a5e64e133c5a2ee
+rootbeerlib/jni/toolChecker.h,Matthew Rollings,2015-06-26T16:10:45Z,e026001047d79e95c1d2818e3ad93937ee1a982c
+rootbeerlib/jni/toolChecker.h,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/jni/Application.mk,Scott Alexander-Bown,2015-06-30T14:14:20Z,2b4d828943c17d66a1f04cb02b2da0930ad5192d
+rootbeerlib/jni/Application.mk,Matthew Rollings,2015-06-30T13:03:45Z,b476d889dc04744fb5c9fc46c2d6527209794d9a
+art/root_beer_icon.svg,Matthew Rollings,2015-06-30T13:04:08Z,12b238f7c8311c8116ef1b9b1b1fdc14f8067bbc
+art/root_beer_icon.svg,Scott Alexander-Bown,2015-06-30T12:58:32Z,317f85d5fae61e5b57776e93c39c38b186ce302e
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libroot-checker.so,Matthew Rollings,2015-06-26T16:00:20Z,9328d1fae6a7e855dc7b5cd417ab28bf210d0cc1
+rootbeerlib/src/main/jniLibs/armeabi-v7a/libroot-checker.so,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+rootbeerlib/jni/Android.mk,Scott Alexander-Bown,2015-06-26T15:50:40Z,d246945d2575623ca137fcc0a4ef1eb8f3c68fab
+app/src/main/java/com/scottyab/rootchecker/RootCheck.java,Matthew Rollings,2015-06-26T14:41:45Z,bd5268a74beb21f2a98c3f59ea717dcd35680349
+app/src/main/java/com/scottyab/rootchecker/RootCheck.java,Matthew Rollings,2015-06-26T14:32:45Z,bb1d88bbf5565c9836759be9d9b04ffe62ff4e8b
+app/src/main/java/com/scottyab/rootchecker/RootCheck.java,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/src/main/java/com/scottyab/rootchecker/RootCheck.java,Scott Alexander-Bown,2015-06-19T17:20:07Z,2451f96910adb976392c74b42e9fca40b842c60b
+app/src/main/java/com/scottyab/rootchecker/RootCheck.java,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/src/main/java/com/scottyab/rootchecker/RootCheck.java,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/java/com/scottyab/rootchecker/Const.java,Matthew Rollings,2015-06-26T14:32:45Z,bb1d88bbf5565c9836759be9d9b04ffe62ff4e8b
+app/src/main/java/com/scottyab/rootchecker/MainActivity.java,Matthew Rollings,2015-06-26T14:32:45Z,bb1d88bbf5565c9836759be9d9b04ffe62ff4e8b
+app/src/main/java/com/scottyab/rootchecker/MainActivity.java,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/src/main/java/com/scottyab/rootchecker/MainActivity.java,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/src/main/java/com/scottyab/rootchecker/MainActivity.java,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/jni/Android.mk,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/jni/Android.mk,Matthew Rollings,2015-06-19T11:06:02Z,81e37803dccfd41189847fb9c8e682031f642305
+app/jni/Android.mk,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/jni/build.sh,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/jni/build.sh,Matthew Rollings,2015-06-19T11:06:02Z,81e37803dccfd41189847fb9c8e682031f642305
+app/jni/build.sh,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/jni/toolChecker.cpp,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/jni/toolChecker.cpp,Matthew Rollings,2015-06-19T11:06:02Z,81e37803dccfd41189847fb9c8e682031f642305
+app/jni/toolChecker.h,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/jni/toolChecker.h,Matthew Rollings,2015-06-19T11:06:02Z,81e37803dccfd41189847fb9c8e682031f642305
+app/src/main/java/com/scottyab/rootchecker/RootCheckNative.java,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/src/main/java/com/scottyab/rootchecker/RootCheckNative.java,Matthew Rollings,2015-06-19T11:06:02Z,81e37803dccfd41189847fb9c8e682031f642305
+app/src/main/java/com/scottyab/rootchecker/RootCheckNative.java,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/src/main/jniLibs/armeabi-v7a/libroot-checker.so,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/src/main/jniLibs/armeabi-v7a/libroot-checker.so,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Scott Alexander-Bown,2015-06-19T17:21:37Z,fdb18e5e2e15c0a7a5cb5ab6d95a569e702c3253
+app/src/main/jniLibs/armeabi-v7a/libtool-checker.so,Matthew Rollings,2015-06-19T11:06:02Z,81e37803dccfd41189847fb9c8e682031f642305
+app/jni/rootChecker.cpp,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/jni/rootChecker.h,Matthew Rollings,2015-06-19T10:09:22Z,f1592567a2d5c8a8f1c1fe8921e23a630b7d86c6
+app/src/androidTest/java/com/scottyab/rootchecker/ApplicationTest.java,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
+app/src/main/java/com/scottyab/rootchecker/util/QLog.java,Scott Alexander-Bown,2015-06-19T09:05:10Z,08453399a94b7ba050345332190e89470162658c
