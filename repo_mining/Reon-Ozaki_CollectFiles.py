@@ -47,8 +47,15 @@ def countfiles(dictfiles, lsttokens, repo):
                 filesjson = shaDetails['files']
                 for filenameObj in filesjson:
                     filename = filenameObj['filename']
-                    dictfiles[filename] = dictfiles.get(filename, 0) + 1
-                    print(filename)
+
+                    if any(filename.endswith(ext) for ext in [".java", ".cpp", ".c", ".kt", ".kts",]):
+                        dictfiles[filename] = dictfiles.get(filename, 0) + 1
+
+                        details = shaDetails['commit']['author']
+                        author = details['name']
+                        date = details['date']
+
+                        print(filename + ' touched by ' + author + ' on ' + date)
             ipage += 1
     except:
         print("Error receiving data")
@@ -64,7 +71,7 @@ repo = 'scottyab/rootbeer'
 # Remember to empty the list when going to commit to GitHub.
 # Otherwise they will all be reverted and you will have to re-create them
 # I would advise to create more than one token for repos with heavy commits
-lstTokens = []
+lstTokens = ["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"]
 
 dictfiles = dict()
 countfiles(dictfiles, lstTokens, repo)
