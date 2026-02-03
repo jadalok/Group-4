@@ -51,14 +51,15 @@ def countfiles(dictfiles, lsttokens, repo):
                 filesjson = shaDetails['files']
 
                 for filenameObj in filesjson:
-                    if "" in filename:
+                    if filenameObj['filename'].endswith(('.cpp', '.h', '.java', '.kt', '.mk')):
                         filename = filenameObj['filename']
                         if filename not in dictfiles:
                             dictfiles[filename] = []
                         
-                        dictfiles[filename].append({"author": author, "date": date, "sha": sha})
+                        dictfiles[filename].append({"author": author, "date": date})
 
-                        print(filename, author, date)
+                        #Commenting out the print to speed things up.
+                        #print(filename, author, date)
             ipage += 1
     except:
         print("Error receiving data")
@@ -88,7 +89,7 @@ with open(fileOutput, 'w', newline='', encoding='utf-8') as fileCSV:
     writer = csv.writer(fileCSV)
 
     # CSV header
-    writer.writerow(["Filename", "Author", "Date", "SHA"])
+    writer.writerow(["Filename", "Author", "Date"])
 
     bigcount = 0
     bigfilename = None
@@ -106,8 +107,7 @@ with open(fileOutput, 'w', newline='', encoding='utf-8') as fileCSV:
             writer.writerow([
                 filename,
                 commit["author"],
-                commit["date"],
-                commit["sha"]
+                commit["date"]
             ])
 
 print(f'The file {bigfilename} has been touched {bigcount} times.')
