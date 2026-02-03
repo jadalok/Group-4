@@ -31,6 +31,7 @@ plt.show()
 
 #Bar chart to show who is making edits (I went for a bar chart instead of histogram b/c bar chart handled this data better.)
 counts = df["Author"].value_counts()
+counts = counts[counts > 10]  # Show only authors with more than 5 commits
 
 plt.figure(figsize=(10, 5))
 counts.plot(kind="bar")
@@ -38,5 +39,21 @@ counts.plot(kind="bar")
 plt.xlabel("Author")
 plt.ylabel("Number of Commits")
 plt.title("Commits per Author")
+plt.tight_layout()
+plt.show()
+
+
+
+#Bar chart like the one above, but only from the 2023 onwards.
+
+df_filtered = df[df["timestamp"].dt.year >= 2023]
+counts_filtered = df_filtered["Author"].value_counts()
+
+plt.figure(figsize=(10, 5))
+counts_filtered.plot(kind="bar")
+
+plt.xlabel("Author")
+plt.ylabel("Number of Commits")
+plt.title("Commits per Author (2023 onwards)")
 plt.tight_layout()
 plt.show()
