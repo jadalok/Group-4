@@ -140,3 +140,19 @@ Each test should include:
 # Student 11: Test deleting an account
 # - Verify that an account can be successfully deleted from the database.
 # Target Method: delete()
+#  def delete(self):
+#        """Deletes the account from the database"""
+#        db.session.delete(self)
+#        db.session.commit()
+# ===========================
+# Test: Delete Account
+# Author: Jason Thompson
+# Date: 2026-02-12
+# Description: Ensure accounts can be deleted
+# ===========================
+def test_delete():
+    """Test deleting an account"""
+    account = Account(role="user")
+
+    # Attempt to delete an account
+    account.delete(account)
