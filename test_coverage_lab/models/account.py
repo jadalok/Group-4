@@ -4,7 +4,7 @@ models/account.py
 Defines the Account model.
 """
 
-from datetime import datetime
+from datetime import datetime, UTC
 import re
 from werkzeug.security import generate_password_hash, check_password_hash
 from models import db
@@ -21,7 +21,7 @@ class Account(db.Model):
     email = db.Column(db.String(120), nullable=False, unique=True)
     phone_number = db.Column(db.String(20))
     disabled = db.Column(db.Boolean, default=False)
-    date_joined = db.Column(db.DateTime, default=datetime.utcnow)
+    date_joined = db.Column(db.DateTime, default=datetime.now(UTC))
     balance = db.Column(db.Float, default=0.0)
     role = db.Column(db.String(20), default="user")  # Possible roles: user, admin
     password_hash = db.Column(db.String(128))
