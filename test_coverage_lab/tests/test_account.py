@@ -69,7 +69,6 @@ def test_account_role_assignment():
 # Date: 2025-01-30
 # Description: Ensure invalid roles raise a DataValidationError.
 # ===========================
-
 def test_invalid_role_assignment():
     """Test assigning an invalid role"""
     account = Account(role="user")
@@ -100,9 +99,19 @@ Each test should include:
 # - Ensure all expected fields are included in the output.
 # Target Method: to_dict()
 
-# Student 2: Test invalid email input
-# - Ensure invalid email formats raise a validation error.
 # Target Method: validate_email()
+# ===========================
+# Test: Test invalid email input
+# Author: Sean Tran
+# Date: 2026-02-12
+# Description: Ensure invalid email formats raise a validation error.
+# ===========================
+def test_validate_email():
+    """Test invalid email input"""
+    account = Account(email="not-an-email")
+
+    with pytest.raises(DataValidationError):
+        account.validate_email()
 
 # Student 3: Test missing required fields
 # - Ensure account initialization fails when required fields are missing.
