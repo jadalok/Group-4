@@ -107,6 +107,34 @@ Each test should include:
 # Student 3: Test missing required fields
 # - Ensure account initialization fails when required fields are missing.
 # Target Method: Account() initialization
+# ===========================
+# Test: Missing Required Fields on Account Initialization
+# Author: Kwasi Clouden
+# Date: 2026-02-13
+# Description: Ensure an account with missing required fields cannot be persisted.
+# ===========================
+
+import pytest
+from models.account import Account
+from models import db
+
+
+def test_account_initialization_missing_fields():
+    """Test that accounts missing required fields cannot be saved to the database"""
+
+    # Missing name
+    bad1 = Account(name=None, email="noname@example.com", role="user")
+    db.session.add(bad1)
+    with pytest.raises(Exception):
+        db.session.commit()
+    db.session.rollback()
+
+    # Missing email
+    bad2 = Account(name="No Email", email=None, role="user")
+    db.session.add(bad2)
+    with pytest.raises(Exception):
+        db.session.commit()
+    db.session.rollback()
 
 # Student 4: Test positive deposit
 # - Verify that depositing a positive amount correctly increases the balance.
