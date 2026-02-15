@@ -1,1 +1,9 @@
 repo_mining/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
