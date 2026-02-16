@@ -138,9 +138,30 @@ def test_validate_email():
 # - Verify that password verification works correctly.
 # Target Methods: set_password() / check_password()
 
+# =================================================================
 # Student 9: Test account deactivation/reactivation
 # - Ensure accounts can be deactivated and reactivated correctly.
 # Target Methods: deactivate() / reactivate()
+# Author: Jada Lok
+# Date: 2025-02-15
+# Description: Test account deactivation/reactivation
+# =================================================================
+
+def test_acc_de_reactivation(setup_account):
+    """Test account deactivation/reactivation"""
+
+    account = setup_account
+
+    # Account should be active initially
+    assert account.disabled == False # Check/verify if the account is active
+
+    account.deactivate() # Deactivate the account
+    db.session.commit() # Commit the change to the database
+    assert account.disabled == True # Check/verify if the account is deactivated
+    
+    account.reactivate() # Reactivate the account
+    db.session.commit() # Commit the change to the database
+    assert account.disabled == False # Check/verify if the account is reactivated
 
 # Student 10: Test email uniqueness enforcement
 # - Ensure duplicate emails are not allowed.
