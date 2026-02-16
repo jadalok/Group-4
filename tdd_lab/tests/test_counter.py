@@ -10,3 +10,35 @@ how to call the web service and assert what it should return.
 - The service must be able to update a counter by name.
 - The service must be able to read the counter
 """
+
+import pytest
+from src import app
+from src import status
+
+@pytest.fixture()
+def client():
+    """Fixture for Flask test client"""
+    return app.test_client()
+
+@pytest.mark.usefixtures("client")
+class TestCounterEndpoints:
+    """Test cases for Counter API"""
+
+    def test_create_counter(self, client):
+        """It should create a counter"""
+        result = client.post('/counters/foo')
+        assert result.status_code == status.HTTP_201_CREATED
+
+    def test_prev_dup_counters(self, client):
+        """Test to prevent duplicate counters"""
+
+        # Create a counter
+        count1 = client.post('/counters/count1')
+        assert count1.status_code == status.HTTP_201_CREATED
+
+        # Attempt to create the same counter again
+        count1_dup = client.post('/counters/count1')
+        assert count1_dup.status_code == status.HTTP_409_CONFLICT
+
+        data = count1_dup.get_json()
+        assert "already exists" in data["error"]
