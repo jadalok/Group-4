@@ -124,10 +124,25 @@ Each test should include:
 # - Ensure withdrawal fails when balance is insufficient.
 # Target Method: withdraw()
 
-# Student 8: Test password hashing
-# - Ensure passwords are properly hashed.
-# - Verify that password verification works correctly.
+# ===========================
+# Student 8: Test: Password Hashing
 # Target Methods: set_password() / check_password()
+# Author: Reon Ozaki
+# Date: 2026-02-16
+# Description: Ensure passwords are properly hashed and verified that password verification works correctly.
+# ===========================
+
+def test_password_hashing():
+    """Test that passwords are hashed and verified correctly"""
+    account = Account(name="Jane Doe", email="janedoe@example.com")
+
+    # Set a password
+    account.set_password("SecurePass123")
+
+    # Verify the password is correctly hashed and verified
+    assert account.check_password("SecurePass123") == True
+    assert account.check_password("WrongPass") == False
+
 
 # Student 9: Test account deactivation/reactivation
 # - Ensure accounts can be deactivated and reactivated correctly.

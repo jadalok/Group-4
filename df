@@ -1,0 +1,68 @@
+[33mcommit 4f128d3d349e69521e1916c545c9170d01b8c211[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmine_repository[m[33m)[m
+Author: ReonOzaki <reonozaki7@gmail.com>
+Date:   Mon Feb 16 21:19:51 2026 -0800
+
+    Successful setup and initial test run
+
+[33mcommit 25bbdb9df46f7b91565283639885907d9fc85557[m
+Author: ReonOzaki <reonozaki7@gmail.com>
+Date:   Mon Feb 2 23:51:32 2026 -0800
+
+    Updated the tokens
+
+[33mcommit 3c29f3d8a90cc5d5b3243479aa52aad68601ca2b[m
+Author: ReonOzaki <reonozaki7@gmail.com>
+Date:   Mon Feb 2 23:44:19 2026 -0800
+
+    Updating the fork from the clone mine_repository
+
+[33mcommit 96c0bf988082074207aa319849779d8f5d404e1d[m
+Author: ReonOzaki <reonozaki7@gmail.com>
+Date:   Mon Feb 2 13:59:22 2026 -0800
+
+    Edited Reon-Ozaki_CollectFiles.py
+
+[33mcommit 93e6769d71183ae8d240c1e9f5d0d102e54e8aef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Author: idk-xv <jadalok05@gmail.com>
+Date:   Mon Feb 2 13:03:54 2026 -0800
+
+    Added contributors.txt
+
+[33mcommit 03440f4c4e6d9e3fe242de5757ee59332fd64503[m
+Author: Jada Lok <137989364+jadalok@users.noreply.github.com>
+Date:   Mon Feb 2 12:56:15 2026 -0800
+
+    Delete example.txt
+    
+    File not needed
+
+[33mcommit c2ef7e2fcfa923cd1758efdde9c345354d592ab1[m
+Author: Jada Lok <137989364+jadalok@users.noreply.github.com>
+Date:   Mon Feb 2 12:55:52 2026 -0800
+
+    Delete contributors.txt
+    
+    Restarting Lab; Repo creator will create the `contributors.txt` file, then everyone else will fork with the file and add their edits
+
+[33mcommit d683ca5a5330478d08802b34ba725e6c0586035a[m
+Merge: 297db1d 7307ce8
+Author: Jada Lok <137989364+jadalok@users.noreply.github.com>
+Date:   Mon Feb 2 10:49:33 2026 -0800
+
+    Merge pull request #2 from KwasiClouden/setup
+    
+    Added my name to contributors.txt file
+
+[33mcommit 297db1db447a7eaf778677a77d252baf0fbb1875[m
+Author: damianeub <damianeub@gmail.com>
+Date:   Mon Feb 2 03:14:31 2026 -0800
+
+    Initial Setup
+    
+    Just throwing a text file in so that the repository has something in it, since GitHub doesn't allow us to fork repositories if they are empty.
+
+[33mcommit 7307ce8546d0637ed4e3228653ae5ffd4c8f1ae9[m
+Author: Kwasi Clouden <clouden@unlv.nevada.edu>
+Date:   Mon Jan 26 21:51:58 2026 -0800
+
+    Add contributors.txt file
