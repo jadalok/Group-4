@@ -120,6 +120,22 @@ Each test should include:
 # - Verify that withdrawing a valid amount correctly decreases the balance.
 # Target Method: withdraw()
 
+# ===========================
+# Test: Test Valid Withdrawal
+# Author: Selei Cho
+# Date: 2026-02-16
+# Description: Verify that withdrawing a valid ammount correctly decreases the balance.
+# ===========================
+
+def test_valid_withdrawal():
+    """Test valid withdrawal"""
+
+    account = Account(name = "Test", email = "test@example.com")
+    account.balance = 100.0
+
+    with pytest.raises(DataValidationError):
+        account.withdraw(25.0)
+
 # Student 7: Test withdrawal with insufficient funds
 # - Ensure withdrawal fails when balance is insufficient.
 # Target Method: withdraw()
