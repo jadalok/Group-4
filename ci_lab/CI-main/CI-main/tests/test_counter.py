@@ -277,3 +277,19 @@ class TestCounterEndpoints:
         assert response.status_code == HTTPStatus.BAD_REQUEST
 
         # TODO: Add an assertion to verify the error message specifically says 'Invalid counter name'S
+
+    # ===========================
+    # Test: Delete counters higher than a threshold
+    # Author: Jason Thompson
+    # Modification: Ensure counters are below a desired number
+    # ===========================
+    def delete_counters_higher_than_thresh(self, client):
+        """Delete counters higher than the threshold"""
+        client.post('/counters/a')
+        client.post('/counters/b')
+        client.put('/counters/a/set/20')
+
+        response = client.delete('/counters/greater/10')
+
+        assert response.status_code == HTTPStatus.OK
+

@@ -24,7 +24,4 @@ def create_counter(name):
     COUNTERS[name] = 0
     return jsonify({name: COUNTERS[name]}), status.HTTP_201_CREATED
 
-def no_counter(name):
-   if counter_exists(name) == False:
-    return jsonify({"error": f"Counter {name} does not exists"}), status.HTTP_409_CONFLICT
    
